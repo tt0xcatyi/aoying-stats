@@ -1,0 +1,13 @@
+{
+ "note": "Append-only archive of closed historical lead-portfolio positions. Rows are never removed.",
+ "accounts": {
+  "5075281354358777856": {
+   "nickname": "熬鹰资本",
+   "source": "history",
+   "closeLeadCount": 9,
+   "lastFetched": 1796301572623,
+   "lastApiCount": 0
+  }
+ },
+ "positions": {}
+}
